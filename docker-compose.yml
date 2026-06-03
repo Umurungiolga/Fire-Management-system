@@ -1,0 +1,105 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: twz-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-twz}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-twz_password}
+      POSTGRES_DB: postgres
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-twz}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  user-service:
+    build: { context: ., dockerfile: services/user-service/Dockerfile }
+    container_name: twz-user-service
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      POSTGRES_HOST: postgres
+      NOTIFICATION_SERVICE_URL: http://notification-service:4005
+    depends_on:
+      postgres: { condition: service_healthy }
+    ports: ["4001:4001"]
+
+  extinguisher-service:
+    build: { context: ., dockerfile: services/extinguisher-service/Dockerfile }
+    container_name: twz-extinguisher-service
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      POSTGRES_HOST: postgres
+      NOTIFICATION_SERVICE_URL: http://notification-service:4005
+    depends_on:
+      postgres: { condition: service_healthy }
+    ports: ["4002:4002"]
+
+  inspection-service:
+    build: { context: ., dockerfile: services/inspection-service/Dockerfile }
+    container_name: twz-inspection-service
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      POSTGRES_HOST: postgres
+      EXTINGUISHER_SERVICE_URL: http://extinguisher-service:4002
+      NOTIFICATION_SERVICE_URL: http://notification-service:4005
+    depends_on:
+      postgres: { condition: service_healthy }
+    ports: ["4003:4003"]
+
+  reporting-service:
+    build: { context: ., dockerfile: services/reporting-service/Dockerfile }
+    container_name: twz-reporting-service
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      EXTINGUISHER_SERVICE_URL: http://extinguisher-service:4002
+      INSPECTION_SERVICE_URL: http://inspection-service:4003
+    depends_on: [extinguisher-service, inspection-service]
+    ports: ["4004:4004"]
+
+  notification-service:
+    build: { context: ., dockerfile: services/notification-service/Dockerfile }
+    container_name: twz-notification-service
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      POSTGRES_HOST: postgres
+    depends_on:
+      postgres: { condition: service_healthy }
+    ports: ["4005:4005"]
+
+  api-gateway:
+    build: { context: ., dockerfile: services/api-gateway/Dockerfile }
+    container_name: twz-api-gateway
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      USER_SERVICE_URL: http://user-service:4001
+      EXTINGUISHER_SERVICE_URL: http://extinguisher-service:4002
+      INSPECTION_SERVICE_URL: http://inspection-service:4003
+      REPORTING_SERVICE_URL: http://reporting-service:4004
+      NOTIFICATION_SERVICE_URL: http://notification-service:4005
+      CORS_ORIGIN: http://localhost:5173,http://localhost:8080
+    depends_on: [user-service, extinguisher-service, inspection-service, reporting-service, notification-service]
+    ports: ["8080:8080"]
+
+  frontend:
+    build: { context: ./frontend, dockerfile: Dockerfile }
+    container_name: twz-frontend
+    restart: unless-stopped
+    environment:
+      VITE_API_URL: http://localhost:8080/api
+    depends_on: [api-gateway]
+    ports: ["5173:80"]
+
+volumes:
+  postgres-data:

@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TZW Fire Extinguisher Management — UI Mockups</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = { theme: { extend: {
+    fontFamily: { sans: ['Inter','ui-sans-serif','system-ui','sans-serif'] },
+    colors: {
+      brand: { 50:'#fff1f1',100:'#ffe1e1',200:'#ffc7c7',400:'#ff6b6b',500:'#f83b3b',600:'#e51d1d',700:'#c11414',900:'#841818' },
+      ink: { 50:'#f6f7f9',100:'#eceef2',200:'#d5dae3',300:'#b0bacb',400:'#8593ad',500:'#657393',600:'#505c79',700:'#424b62',800:'#3a4153',900:'#0f172a',950:'#0b0f1a' },
+    },
+    boxShadow: { card:'0 1px 3px rgba(16,24,40,.12)', soft:'0 20px 40px -16px rgba(16,24,40,.35)' },
+  } } };
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>body{font-family:Inter,sans-serif} .frame{box-shadow:0 20px 50px -20px rgba(16,24,40,.45)}</style>
+</head>
+<body class="bg-[#e9ebf0] text-ink-900 p-8 lg:p-14">
+
+<!-- ===== Title ===== -->
+<header class="max-w-[1400px] mx-auto mb-10">
+  <div class="flex items-center gap-3">
+    <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center">
+      <svg viewBox="0 0 24 24" class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A4 4 0 0 0 12 21a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5.5 2.5-1.5 3-1.5 3 .5-3-1.5-6-4.5-7.5C9 7 9 9.5 7.5 11A4.5 4.5 0 0 0 6 14a4 4 0 0 0 2.5 3.5"/></svg>
+    </div>
+    <div>
+      <h1 class="text-2xl font-extrabold tracking-tight">TZW LTD — Fire Extinguisher Management System</h1>
+      <p class="text-ink-500 text-sm">UI Mockups · Login · Registration · Dashboard · Extinguishers · Inspections · Reports</p>
+    </div>
+  </div>
+</header>
+
+<div class="max-w-[1400px] mx-auto grid lg:grid-cols-2 gap-x-10 gap-y-14">
+
+<!-- ============ 1. LOGIN ============ -->
+<section>
+  <p class="text-xs font-bold uppercase tracking-widest text-ink-500 mb-3">01 · Login</p>
+  <div class="frame rounded-2xl overflow-hidden grid grid-cols-2 bg-white h-[460px]">
+    <div class="relative bg-ink-900 text-white p-8 flex flex-col justify-between overflow-hidden">
+      <div class="absolute -top-16 -right-16 w-56 h-56 rounded-full bg-brand-600/30 blur-3xl"></div>
+      <div class="relative font-extrabold text-lg">TZW <span class="text-brand-400">LTD</span></div>
+      <div class="relative">
+        <h2 class="text-2xl font-extrabold leading-tight">Fire Extinguisher<br><span class="text-brand-400">Management</span></h2>
+        <p class="text-ink-300 text-xs mt-3">Track inventory, schedule inspections, monitor compliance in real time.</p>
+      </div>
+      <p class="relative text-[10px] text-ink-500">© 2026 TZW LTD</p>
+    </div>
+    <div class="p-8 flex flex-col justify-center">
+      <h3 class="text-xl font-extrabold">Sign in</h3>
+      <p class="text-xs text-ink-500 mb-5">Welcome back. Please enter your details.</p>
+      <label class="text-xs font-medium text-ink-700">Email address</label>
+      <div class="mt-1 mb-3 rounded-xl border border-ink-200 px-3 py-2.5 text-sm text-ink-400">admin@twz.com</div>
+      <label class="text-xs font-medium text-ink-700">Password</label>
+      <div class="mt-1 mb-4 rounded-xl border border-ink-200 px-3 py-2.5 text-sm text-ink-400 flex justify-between"><span>••••••••</span><span>👁</span></div>
+      <button class="rounded-xl bg-brand-600 text-white py-2.5 text-sm font-semibold">Sign in</button>
+      <p class="text-center text-xs text-ink-500 mt-4">Don't have an account? <span class="text-brand-600 font-semibold">Create one</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. REGISTER ============ -->
+<section>
+  <p class="text-xs font-bold uppercase tracking-widest text-ink-500 mb-3">02 · Registration</p>
+  <div class="frame rounded-2xl overflow-hidden bg-white h-[460px] p-8 flex flex-col justify-center">
+    <h3 class="text-xl font-extrabold">Create your account</h3>
+    <p class="text-xs text-ink-500 mb-5">Join the TZW fire safety platform.</p>
+    <div class="grid grid-cols-2 gap-3 mb-3">
+      <div><label class="text-xs font-medium text-ink-700">First name</label><div class="mt-1 rounded-xl border border-ink-200 px-3 py-2.5 text-sm text-ink-400">Jane</div></div>
+      <div><label class="text-xs font-medium text-ink-700">Last name</label><div class="mt-1 rounded-xl border border-ink-200 px-3 py-2.5 text-sm text-ink-400">Doe</div></div>
+    </div>
+    <label class="text-xs font-medium text-ink-700">Email address</label>
+    <div class="mt-1 mb-3 rounded-xl border border-ink-200 px-3 py-2.5 text-sm text-ink-400">jane@twz.com</div>
+    <label class="text-xs font-medium text-ink-700">Password</label>
+    <div class="mt-1 mb-3 rounded-xl border border-ink-200 px-3 py-2.5 text-sm text-ink-400">••••••••</div>
+    <ul class="text-xs space-y-1 mb-4">
+      <li class="flex items-center gap-2 text-emerald-600"><span class="w-4 h-4 rounded-full bg-emerald-100 flex items-center justify-center">✓</span>At least 8 characters</li>
+      <li class="flex items-center gap-2 text-emerald-600"><span class="w-4 h-4 rounded-full bg-emerald-100 flex items-center justify-center">✓</span>Contains a letter &amp; a number</li>
+    </ul>
+    <button class="rounded-xl bg-brand-600 text-white py-2.5 text-sm font-semibold">Create account</button>
+  </div>
+</section>
+
+<!-- ============ 3. DASHBOARD (full width) ============ -->
+<section class="lg:col-span-2">
+  <p class="text-xs font-bold uppercase tracking-widest text-ink-500 mb-3">03 · Dashboard</p>
+  <div class="frame rounded-2xl overflow-hidden bg-ink-50 flex h-[560px]">
+    <!-- sidebar -->
+    <aside class="w-56 bg-ink-900 text-ink-100 p-4 flex flex-col">
+      <div class="flex items-center gap-2 mb-6 px-2"><div class="w-8 h-8 rounded-lg bg-gradient-to-br from-brand-500 to-brand-700"></div><span class="font-extrabold text-white">TZW <span class="text-brand-400">LTD</span></span></div>
+      <nav class="space-y-1 text-sm">
+        <div class="px-3 py-2 rounded-xl bg-brand-600 text-white font-medium">Dashboard</div>
+        <div class="px-3 py-2 rounded-xl text-ink-300">Extinguishers</div>
+        <div class="px-3 py-2 rounded-xl text-ink-300">Inspections</div>
+        <div class="px-3 py-2 rounded-xl text-ink-300">Maintenance</div>
+        <div class="px-3 py-2 rounded-xl text-ink-300">Reports</div>
+        <div class="px-3 py-2 rounded-xl text-ink-300">Users</div>
+      </nav>
+      <div class="mt-auto flex items-center gap-2 bg-white/5 rounded-xl p-2"><div class="w-8 h-8 rounded-full bg-ink-700"></div><div class="text-xs"><p class="text-white font-semibold">System Admin</p><p class="text-amber-300">admin</p></div></div>
+    </aside>
+    <!-- content -->
+    <div class="flex-1 p-6 overflow-hidden">
+      <h2 class="text-xl font-extrabold">Welcome back, Admin</h2>
+      <p class="text-xs text-ink-500 mb-4">Real-time status of your fire safety estate.</p>
+      <div class="grid grid-cols-4 gap-3 mb-4">
+        <div class="bg-white rounded-2xl border border-ink-100 p-4"><div class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-500 to-brand-700"></div><p class="text-2xl font-extrabold mt-3">128</p><p class="text-xs text-ink-500">Total Extinguishers</p></div>
+        <div class="bg-white rounded-2xl border border-ink-100 p-4"><div class="w-9 h-9 rounded-xl bg-gradient-to-br from-sky-500 to-sky-700"></div><p class="text-2xl font-extrabold mt-3">14</p><p class="text-xs text-ink-500">Pending Inspections</p></div>
+        <div class="bg-white rounded-2xl border border-ink-100 p-4"><div class="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-amber-600"></div><p class="text-2xl font-extrabold mt-3">5</p><p class="text-xs text-ink-500">Overdue</p></div>
+        <div class="bg-white rounded-2xl border border-ink-100 p-4"><div class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500 to-emerald-700"></div><p class="text-2xl font-extrabold mt-3">63</p><p class="text-xs text-ink-500">Maintenance Logs</p></div>
+      </div>
+      <div class="grid grid-cols-3 gap-3">
+        <div class="bg-white rounded-2xl border border-ink-100 p-4 flex flex-col items-center">
+          <p class="self-start text-sm font-bold mb-2">Compliance</p>
+          <div class="relative w-28 h-28">
+            <svg class="w-28 h-28 -rotate-90" viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" fill="none" stroke="#eceef2" stroke-width="12"/><circle cx="60" cy="60" r="52" fill="none" stroke="#10b981" stroke-width="12" stroke-linecap="round" stroke-dasharray="327" stroke-dashoffset="46"/></svg>
+            <div class="absolute inset-0 flex flex-col items-center justify-center"><span class="text-2xl font-extrabold">86%</span><span class="text-[10px] text-ink-400">compliant</span></div>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl border border-ink-100 p-4">
+          <p class="text-sm font-bold mb-3">Inventory by Type</p>
+          <div class="space-y-2 text-xs">
+            <div><div class="flex justify-between"><span>CO2</span><span>42</span></div><div class="h-2 rounded-full bg-ink-100 mt-1"><div class="h-full rounded-full bg-ink-700 w-[80%]"></div></div></div>
+            <div><div class="flex justify-between"><span>Dry Chemical</span><span>38</span></div><div class="h-2 rounded-full bg-ink-100 mt-1"><div class="h-full rounded-full bg-amber-500 w-[70%]"></div></div></div>
+            <div><div class="flex justify-between"><span>Foam</span><span>30</span></div><div class="h-2 rounded-full bg-ink-100 mt-1"><div class="h-full rounded-full bg-violet-500 w-[55%]"></div></div></div>
+            <div><div class="flex justify-between"><span>Water</span><span>18</span></div><div class="h-2 rounded-full bg-ink-100 mt-1"><div class="h-full rounded-full bg-sky-500 w-[35%]"></div></div></div>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl border border-ink-100 p-4">
+          <p class="text-sm font-bold mb-3">Expiring Soon</p>
+          <div class="space-y-2">
+            <div class="flex items-center gap-2 border border-ink-100 rounded-xl px-2 py-1.5"><div class="w-7 h-7 rounded-lg bg-amber-100"></div><div class="text-xs flex-1"><p class="font-semibold">FE-1004</p><p class="text-ink-400">Building B</p></div><span class="text-[10px] text-amber-700 font-semibold">Sep 20</span></div>
+            <div class="flex items-center gap-2 border border-ink-100 rounded-xl px-2 py-1.5"><div class="w-7 h-7 rounded-lg bg-amber-100"></div><div class="text-xs flex-1"><p class="font-semibold">FE-1009</p><p class="text-ink-400">Warehouse</p></div><span class="text-[10px] text-amber-700 font-semibold">Oct 02</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. EXTINGUISHERS LIST ============ -->
+<section class="lg:col-span-2">
+  <p class="text-xs font-bold uppercase tracking-widest text-ink-500 mb-3">04 · Fire Extinguishers (list + filters + pagination)</p>
+  <div class="frame rounded-2xl overflow-hidden bg-white p-6">
+    <div class="flex items-center justify-between mb-4">
+      <div><h2 class="text-xl font-extrabold">Fire Extinguishers</h2><p class="text-xs text-ink-500">Manage your full extinguisher inventory.</p></div>
+      <button class="rounded-xl bg-brand-600 text-white px-4 py-2 text-sm font-semibold">+ Register extinguisher</button>
+    </div>
+    <div class="flex gap-3 mb-4">
+      <div class="flex-1 rounded-xl border border-ink-200 px-3 py-2 text-sm text-ink-400">🔍 Search serial or location…</div>
+      <div class="rounded-xl border border-ink-200 px-3 py-2 text-sm text-ink-500">All statuses ▾</div>
+      <div class="rounded-xl border border-ink-200 px-3 py-2 text-sm text-ink-500">All types ▾</div>
+    </div>
+    <table class="w-full text-sm">
+      <thead><tr class="text-left text-[10px] uppercase tracking-wider text-ink-400 border-b border-ink-100">
+        <th class="py-2">Serial / Location</th><th>Type · Size</th><th>Expiry</th><th>Status</th><th class="text-right">Actions</th></tr></thead>
+      <tbody class="divide-y divide-ink-50">
+        <tr><td class="py-3"><p class="font-semibold">FE-1001</p><p class="text-xs text-ink-400">Building A - Lobby</p></td><td><span class="px-2 py-0.5 rounded-full bg-violet-100 text-violet-700 text-xs font-semibold">CO2</span> 5lb</td><td>Jan 15, 2026</td><td><span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 text-xs font-semibold">active</span></td><td class="text-right text-ink-400">✎  🗑</td></tr>
+        <tr><td class="py-3"><p class="font-semibold">FE-1002</p><p class="text-xs text-ink-400">Building A - Floor 2</p></td><td><span class="px-2 py-0.5 rounded-full bg-violet-100 text-violet-700 text-xs font-semibold">Dry Chemical</span> 9lb</td><td>Jun 10, 2025</td><td><span class="px-2 py-0.5 rounded-full bg-brand-100 text-brand-700 text-xs font-semibold">expired</span></td><td class="text-right text-ink-400">✎  🗑</td></tr>
+        <tr><td class="py-3"><p class="font-semibold">FE-1003</p><p class="text-xs text-ink-400">Building B - Kitchen</p></td><td><span class="px-2 py-0.5 rounded-full bg-violet-100 text-violet-700 text-xs font-semibold">Foam</span> 12lb</td><td>Mar 01, 2027</td><td><span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 text-xs font-semibold">active</span></td><td class="text-right text-ink-400">✎  🗑</td></tr>
+        <tr><td class="py-3"><p class="font-semibold">FE-1005</p><p class="text-xs text-ink-400">Warehouse - Bay 1</p></td><td><span class="px-2 py-0.5 rounded-full bg-violet-100 text-violet-700 text-xs font-semibold">Water</span> 12lb</td><td>Jul 01, 2025</td><td><span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-700 text-xs font-semibold">maintenance</span></td><td class="text-right text-ink-400">✎  🗑</td></tr>
+      </tbody>
+    </table>
+    <div class="flex items-center justify-between mt-4 text-xs text-ink-500">
+      <span>Page <b>1</b> of 13 · 128 records</span>
+      <div class="flex gap-1 items-center"><span class="px-2 py-1 border border-ink-200 rounded-lg">‹</span><span class="w-8 h-8 rounded-lg bg-brand-600 text-white flex items-center justify-center">1</span><span class="w-8 h-8 rounded-lg flex items-center justify-center">2</span><span class="w-8 h-8 rounded-lg flex items-center justify-center">3</span><span class="px-2 py-1 border border-ink-200 rounded-lg">›</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. INSPECTION SCHEDULING (modal) ============ -->
+<section>
+  <p class="text-xs font-bold uppercase tracking-widest text-ink-500 mb-3">05 · Schedule Inspection</p>
+  <div class="frame rounded-2xl overflow-hidden bg-ink-100 h-[440px] flex items-center justify-center p-6">
+    <div class="w-full max-w-md bg-white rounded-2xl shadow-soft">
+      <div class="flex items-center justify-between px-5 py-3 border-b border-ink-100"><h3 class="font-bold">Schedule Inspection</h3><span class="text-ink-400">✕</span></div>
+      <div class="p-5 space-y-3">
+        <div><label class="text-xs font-medium text-ink-700">Fire Extinguisher</label><div class="mt-1 rounded-xl border border-ink-200 px-3 py-2.5 text-sm text-ink-500">FE-1001 — Building A - Lobby ▾</div></div>
+        <div class="grid grid-cols-2 gap-3">
+          <div><label class="text-xs font-medium text-ink-700">Inspection Date</label><div class="mt-1 rounded-xl border border-ink-200 px-3 py-2.5 text-sm text-ink-400">2026-06-15</div></div>
+          <div><label class="text-xs font-medium text-ink-700">Time</label><div class="mt-1 rounded-xl border border-ink-200 px-3 py-2.5 text-sm text-ink-400">09:00</div></div>
+        </div>
+        <div><label class="text-xs font-medium text-ink-700">Notes</label><div class="mt-1 rounded-xl border border-ink-200 px-3 py-2.5 text-sm text-ink-300 h-16">Optional instructions for the inspector…</div></div>
+      </div>
+      <div class="flex justify-end gap-2 px-5 py-3 border-t border-ink-100 bg-ink-50 rounded-b-2xl"><button class="px-3 py-2 text-sm text-ink-600">Cancel</button><button class="px-4 py-2 text-sm font-semibold rounded-xl bg-brand-600 text-white">Schedule</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. REPORTS ============ -->
+<section>
+  <p class="text-xs font-bold uppercase tracking-widest text-ink-500 mb-3">06 · Reports &amp; Export</p>
+  <div class="frame rounded-2xl overflow-hidden bg-white h-[440px] p-6">
+    <div class="flex items-center justify-between mb-4"><div><h2 class="text-lg font-extrabold">Reports &amp; Analytics</h2><p class="text-xs text-ink-500">Real-time reporting.</p></div><div class="flex gap-2"><span class="px-3 py-1.5 rounded-xl border border-ink-200 text-xs font-semibold">⬇ PDF</span><span class="px-3 py-1.5 rounded-xl border border-ink-200 text-xs font-semibold">⬇ CSV</span></div></div>
+    <div class="grid grid-cols-2 gap-3">
+      <div class="rounded-2xl border border-ink-100 p-4"><p class="text-sm font-bold mb-2">Inventory</p><div class="grid grid-cols-4 gap-2 text-center"><div class="rounded-xl border border-ink-100 p-2"><p class="font-extrabold">128</p><p class="text-[10px] text-ink-400">Total</p></div><div class="rounded-xl border border-ink-100 p-2"><p class="font-extrabold text-emerald-600">110</p><p class="text-[10px] text-ink-400">Active</p></div><div class="rounded-xl border border-ink-100 p-2"><p class="font-extrabold text-amber-600">6</p><p class="text-[10px] text-ink-400">Maint.</p></div><div class="rounded-xl border border-ink-100 p-2"><p class="font-extrabold text-brand-600">12</p><p class="text-[10px] text-ink-400">Expired</p></div></div></div>
+      <div class="rounded-2xl border border-ink-100 p-4"><p class="text-sm font-bold mb-2">Inspections</p><div class="grid grid-cols-4 gap-2 text-center"><div class="rounded-xl border border-ink-100 p-2"><p class="font-extrabold">92</p><p class="text-[10px] text-ink-400">Total</p></div><div class="rounded-xl border border-ink-100 p-2"><p class="font-extrabold text-sky-600">14</p><p class="text-[10px] text-ink-400">Pending</p></div><div class="rounded-xl border border-ink-100 p-2"><p class="font-extrabold text-emerald-600">73</p><p class="text-[10px] text-ink-400">Done</p></div><div class="rounded-xl border border-ink-100 p-2"><p class="font-extrabold text-brand-600">5</p><p class="text-[10px] text-ink-400">Overdue</p></div></div></div>
+      <div class="rounded-2xl border border-ink-100 p-4"><p class="text-sm font-bold mb-2">Compliance</p><div class="grid grid-cols-3 gap-2 text-center"><div class="rounded-xl border border-ink-100 p-2"><p class="font-extrabold text-emerald-600">86%</p><p class="text-[10px] text-ink-400">Rate</p></div><div class="rounded-xl border border-ink-100 p-2"><p class="font-extrabold text-brand-600">12</p><p class="text-[10px] text-ink-400">Expired</p></div><div class="rounded-xl border border-ink-100 p-2"><p class="font-extrabold text-amber-600">9</p><p class="text-[10px] text-ink-400">≤30d</p></div></div></div>
+      <div class="rounded-2xl border border-ink-100 p-4"><p class="text-sm font-bold mb-2">Maintenance</p><div class="rounded-xl border border-ink-100 p-2 text-center mb-2"><p class="font-extrabold">63</p><p class="text-[10px] text-ink-400">Total records</p></div><div class="text-xs space-y-1"><div class="flex justify-between"><span>FE-1005</span><span class="px-2 rounded-full bg-violet-100 text-violet-700">4 logs</span></div><div class="flex justify-between"><span>FE-1002</span><span class="px-2 rounded-full bg-violet-100 text-violet-700">3 logs</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<footer class="max-w-[1400px] mx-auto mt-14 text-center text-xs text-ink-400">
+  TZW LTD Fire Extinguisher Management System · UI Mockups · Built to match the implemented React + Tailwind frontend.
+</footer>
+</body>
+</html>

@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+coverage/
+*.log
+logs/*.log
+!logs/.gitkeep
+.env
+.env.local
+.DS_Store
+*.pdf
+*.csv
+!docs/**/*.csv
+postgres-data/
+.vite/

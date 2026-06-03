@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>TZW — Login &amp; Sign Up (Figma import)</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = { theme: { extend: {
+    fontFamily: { sans: ['Inter','ui-sans-serif','system-ui','sans-serif'] },
+    colors: {
+      brand: { 50:'#fff1f1',100:'#ffe1e1',200:'#ffc7c7',400:'#ff6b6b',500:'#f83b3b',600:'#e51d1d',700:'#c11414',900:'#841818' },
+      ink: { 50:'#f6f7f9',100:'#eceef2',200:'#d5dae3',300:'#b0bacb',400:'#8593ad',500:'#657393',600:'#505c79',700:'#424b62',800:'#3a4153',900:'#0f172a',950:'#0b0f1a' },
+    },
+  } } };
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>body{font-family:Inter,sans-serif} .frame{box-shadow:0 24px 60px -24px rgba(16,24,40,.45)}</style>
+</head>
+<body class="bg-[#e9ebf0] p-10">
+
+<div class="flex flex-col items-center gap-16">
+
+  <!-- ============ LOGIN (1100 x 620) ============ -->
+  <div>
+    <p class="text-xs font-bold uppercase tracking-widest text-ink-500 mb-3">Login</p>
+    <div class="frame rounded-2xl overflow-hidden grid grid-cols-2 bg-white" style="width:1100px;height:620px">
+      <!-- hero -->
+      <div class="relative bg-ink-900 text-white p-12 flex flex-col justify-between overflow-hidden">
+        <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-brand-600/30 blur-3xl"></div>
+        <div class="absolute -bottom-32 -left-16 w-96 h-96 rounded-full bg-brand-500/20 blur-3xl"></div>
+        <div class="relative flex items-center gap-3">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center">
+            <svg viewBox="0 0 24 24" class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A4 4 0 0 0 12 21a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5.5 2.5-1.5 3-1.5 3 .5-3-1.5-6-4.5-7.5C9 7 9 9.5 7.5 11A4.5 4.5 0 0 0 6 14a4 4 0 0 0 2.5 3.5"/></svg>
+          </div>
+          <div><p class="text-xl font-extrabold">TZW <span class="text-brand-400">LTD</span></p><p class="text-[10px] uppercase tracking-widest text-ink-400">Fire Safety Systems</p></div>
+        </div>
+        <div class="relative">
+          <h1 class="text-4xl font-extrabold leading-tight">Fire Extinguisher<br><span class="text-brand-400">Management System</span></h1>
+          <p class="mt-4 text-ink-300 text-sm leading-relaxed max-w-sm">Track inventory, schedule inspections, log maintenance, and monitor compliance in real time.</p>
+          <ul class="mt-8 space-y-3 text-sm text-ink-200">
+            <li class="flex items-center gap-3"><span class="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center text-brand-300">▣</span>Centralised extinguisher inventory</li>
+            <li class="flex items-center gap-3"><span class="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center text-brand-300">▤</span>Smart inspection scheduling</li>
+            <li class="flex items-center gap-3"><span class="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center text-brand-300">◆</span>Live compliance monitoring</li>
+          </ul>
+        </div>
+        <p class="relative text-xs text-ink-500">© 2026 TZW LTD · RESTful Microservices Platform</p>
+      </div>
+      <!-- form -->
+      <div class="p-12 flex flex-col justify-center">
+        <h2 class="text-2xl font-extrabold text-ink-900">Sign in</h2>
+        <p class="text-sm text-ink-500 mt-1 mb-8">Welcome back. Please enter your details.</p>
+        <label class="text-sm font-medium text-ink-700">Email address</label>
+        <div class="mt-1.5 mb-4 rounded-xl border border-ink-200 px-3.5 py-2.5 text-sm text-ink-400">admin@twz.com</div>
+        <label class="text-sm font-medium text-ink-700">Password</label>
+        <div class="mt-1.5 mb-2 rounded-xl border border-ink-200 px-3.5 py-2.5 text-sm text-ink-400 flex items-center justify-between"><span>••••••••</span><span class="text-ink-300">◉</span></div>
+        <div class="text-right mb-5"><span class="text-xs font-semibold text-brand-600">Forgot password?</span></div>
+        <button class="rounded-xl bg-brand-600 text-white py-3 text-sm font-semibold">Sign in</button>
+        <p class="text-center text-sm text-ink-500 mt-6">Don't have an account? <span class="text-brand-600 font-semibold">Create one</span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ SIGN UP (1100 x 620) ============ -->
+  <div>
+    <p class="text-xs font-bold uppercase tracking-widest text-ink-500 mb-3">Sign Up</p>
+    <div class="frame rounded-2xl overflow-hidden grid grid-cols-2 bg-white" style="width:1100px;height:620px">
+      <!-- hero -->
+      <div class="relative bg-ink-900 text-white p-12 flex flex-col justify-between overflow-hidden">
+        <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-brand-600/30 blur-3xl"></div>
+        <div class="absolute -bottom-32 -left-16 w-96 h-96 rounded-full bg-brand-500/20 blur-3xl"></div>
+        <div class="relative flex items-center gap-3">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center">
+            <svg viewBox="0 0 24 24" class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A4 4 0 0 0 12 21a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5.5 2.5-1.5 3-1.5 3 .5-3-1.5-6-4.5-7.5C9 7 9 9.5 7.5 11A4.5 4.5 0 0 0 6 14a4 4 0 0 0 2.5 3.5"/></svg>
+          </div>
+          <div><p class="text-xl font-extrabold">TZW <span class="text-brand-400">LTD</span></p><p class="text-[10px] uppercase tracking-widest text-ink-400">Fire Safety Systems</p></div>
+        </div>
+        <div class="relative">
+          <h1 class="text-4xl font-extrabold leading-tight">Join the<br><span class="text-brand-400">TZW platform</span></h1>
+          <p class="mt-4 text-ink-300 text-sm leading-relaxed max-w-sm">Create your account to manage fire safety equipment across every building you protect.</p>
+        </div>
+        <p class="relative text-xs text-ink-500">© 2026 TZW LTD · RESTful Microservices Platform</p>
+      </div>
+      <!-- form -->
+      <div class="p-12 flex flex-col justify-center">
+        <h2 class="text-2xl font-extrabold text-ink-900">Create your account</h2>
+        <p class="text-sm text-ink-500 mt-1 mb-6">Join the TZW fire safety platform.</p>
+        <div class="grid grid-cols-2 gap-3 mb-4">
+          <div><label class="text-sm font-medium text-ink-700">First name</label><div class="mt-1.5 rounded-xl border border-ink-200 px-3.5 py-2.5 text-sm text-ink-400">Jane</div></div>
+          <div><label class="text-sm font-medium text-ink-700">Last name</label><div class="mt-1.5 rounded-xl border border-ink-200 px-3.5 py-2.5 text-sm text-ink-400">Doe</div></div>
+        </div>
+        <label class="text-sm font-medium text-ink-700">Email address</label>
+        <div class="mt-1.5 mb-4 rounded-xl border border-ink-200 px-3.5 py-2.5 text-sm text-ink-400">jane@twz.com</div>
+        <label class="text-sm font-medium text-ink-700">Password</label>
+        <div class="mt-1.5 mb-4 rounded-xl border border-ink-200 px-3.5 py-2.5 text-sm text-ink-400">••••••••</div>
+        <ul class="text-xs space-y-1.5 mb-6">
+          <li class="flex items-center gap-2 text-emerald-600"><span class="w-4 h-4 rounded-full bg-emerald-100 flex items-center justify-center">✓</span>At least 8 characters</li>
+          <li class="flex items-center gap-2 text-emerald-600"><span class="w-4 h-4 rounded-full bg-emerald-100 flex items-center justify-center">✓</span>Contains a letter</li>
+          <li class="flex items-center gap-2 text-ink-400"><span class="w-4 h-4 rounded-full bg-ink-100 flex items-center justify-center">✓</span>Contains a number</li>
+        </ul>
+        <button class="rounded-xl bg-brand-600 text-white py-3 text-sm font-semibold">Create account</button>
+        <p class="text-center text-sm text-ink-500 mt-6">Already registered? <span class="text-brand-600 font-semibold">Sign in</span></p>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

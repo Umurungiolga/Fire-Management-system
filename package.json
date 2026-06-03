@@ -1,0 +1,33 @@
+{
+  "name": "twz-fire-extinguisher-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TZW LTD Fire Extinguisher Management System - RESTful Microservices",
+  "workspaces": [
+    "packages/*",
+    "services/*",
+    "frontend"
+  ],
+  "scripts": {
+    "db:up": "docker compose up -d postgres",
+    "db:down": "docker compose stop postgres",
+    "migrate": "npm run migrate -w services/user-service && npm run migrate -w services/extinguisher-service && npm run migrate -w services/inspection-service && npm run migrate -w services/notification-service",
+    "seed": "npm run seed -w services/user-service && npm run seed -w services/extinguisher-service",
+    "dev:gateway": "npm run dev -w services/api-gateway",
+    "dev:user": "npm run dev -w services/user-service",
+    "dev:extinguisher": "npm run dev -w services/extinguisher-service",
+    "dev:inspection": "npm run dev -w services/inspection-service",
+    "dev:reporting": "npm run dev -w services/reporting-service",
+    "dev:notification": "npm run dev -w services/notification-service",
+    "dev:services": "concurrently -n gateway,user,exting,inspect,report,notify -c cyan,green,yellow,magenta,blue,gray \"npm:dev:gateway\" \"npm:dev:user\" \"npm:dev:extinguisher\" \"npm:dev:inspection\" \"npm:dev:reporting\" \"npm:dev:notification\"",
+    "dev:frontend": "npm run dev -w frontend",
+    "dev": "concurrently -n backend,frontend -c blue,green \"npm:dev:services\" \"npm:dev:frontend\"",
+    "start": "docker compose up --build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
